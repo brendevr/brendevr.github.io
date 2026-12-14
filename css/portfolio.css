@@ -89,7 +89,8 @@
 .project-desc {
     min-height: 0;
     flex: 1;
-    overflow: scroll;
+    overflow-y: auto;
+    overflow-x: hidden;
     background-color: rgba(31, 31, 31, 0.624);
     border: 1px solid rgb(39, 39, 39);
     margin-top: 3px;
